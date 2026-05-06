@@ -5,10 +5,10 @@ exports.validatePayJob = [
 ];
 
 exports.validateDeposit = [
-  param("userId")
+  param("userIdOIAOS")
     .isInt({ gt: 0 })
     .withMessage("User ID must be a positive integer"),
-  body("amount")
+  body("amountOIAOS")
     .isFloat({ gt: 0 })
     .withMessage("Amount must be a positive number"),
 ];
